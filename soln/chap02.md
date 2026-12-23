@@ -368,7 +368,7 @@ Another is to report the difference in relative terms.
 For example, we might say that first pregnancies are 0.2% longer than others, on average.
 
 ```python
-diff / live["prglngth"].mean() * 100
+diff / other_mean * 100
 ```
 
 Another option is to report a **standardized** effect size, which is a statistic intended to quantify the size of an effect in a way that is comparable between different quantities and different groups.
