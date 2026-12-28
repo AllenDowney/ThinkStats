@@ -201,7 +201,7 @@ total_hits = results.sum()
 n, total_shots, total_hits
 ```
 
-With 30 competitors, we have results from 150 rounds of 25 shots each, with 3750 hits out of a total of 3575 attempts.
+With 30 competitors, we have results from 150 rounds of 25 shots each, with 3575 hits out of a total of 3750 attempts.
 So the overall success rate is 95.3%.
 
 ```python

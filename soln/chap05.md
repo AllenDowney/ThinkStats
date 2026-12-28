@@ -203,7 +203,7 @@ columns = ["1", "2", "3", "4", "5"]
 results = table[columns].values.flatten()
 ```
 
-With 30 competitors, we have results from 150 rounds of 25 shots each, with 3750 hits out of a total of 3575 attempts.
+With 30 competitors, we have results from 150 rounds of 25 shots each, with 3575 hits out of a total of 3750 attempts.
 
 ```python
 total_shots = 25 * len(results)
